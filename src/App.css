@@ -1,0 +1,220 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+body {
+    font-family: 'Space Mono',Arial, sans-serif;
+    background-color: hsl(185, 41%, 84%);    
+}
+
+.logo-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 2.2rem;
+}
+
+.body-interface-section {
+    background-color: hsl(0, 100%, 100%);
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+    padding: 1.5rem;
+}
+
+.bill-container {
+    margin-bottom: 1rem;
+    position: relative;
+}
+
+.bill-error-container {
+    display: flex;
+    justify-content: space-between;
+}
+
+label {
+    display: block;
+    margin: 0.5rem 0;
+}
+
+.dollar {
+    position: absolute;
+    width: 11px;
+    left: 10px;
+    top: 43px;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+}
+
+.bill-input {
+    -webkit-appearance: none;
+    background-color: hsl(185, 41%, 84%);
+    padding: 0.7rem;
+    width: 100%;
+    border: none;
+    text-align: right;
+}
+
+input[type:"number"]:focus {
+    border: hsl(172, 67%, 45%);
+    outline: none;
+}
+
+.tip-options-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+}
+
+input[type="radio"] {
+    display: none;
+}
+
+.tip-label {
+    background-color: hsl(183, 100%, 15%);
+    color: white;
+    padding: 1rem;
+    text-align: center;
+    border-radius: 8px;
+    width: 10rem;
+}
+
+.tip-label:hover {
+    background-color: hsl(172, 67%, 45%);
+    cursor: pointer;
+}
+
+input[type="radio"]:checked + label {
+    background-color: hsl(172, 67%, 45%);
+}
+
+.custom-tip {
+    padding: 1rem;
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+    background-color: hsl(185, 41%, 84%);
+    width: 10rem;
+    text-align: right;
+    border-radius: 8px;
+}
+
+.custom-tip::placeholder {
+    color: hsl(183, 100%, 15%);
+    font-weight: 600;
+    text-align: center;
+}
+
+.people-container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.error-message {
+    color: red;
+    margin-top: 0.2rem;
+}
+
+.people-input-container {
+    position: relative;
+}
+
+.person {
+    position: absolute;
+    width: 14px;
+    left: 10px;
+    top: 11px;
+}
+
+.people-input {
+    background-color: hsl(185, 41%, 84%);
+    padding: 0.7rem;
+    width: 100%;
+    border: none;
+    text-align: right;
+}
+
+.interface {
+    background-color: hsl(183, 100%, 15%);
+    margin-top: 1rem;
+    border-radius: 16px;
+    padding: 1rem;
+    color: white;
+}
+
+.tip-amount-container {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1.5rem;
+}
+
+.tip-amount {
+    font-size: 2rem;
+    font-weight: 600;
+    color: hsl(172, 67%, 45%);
+}
+
+.reset-button {
+    background-color: hsl(172, 67%, 45%);
+    color: hsl(183, 100%, 15%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 1rem;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 1.3rem;
+    font-weight: 550;
+}
+
+.reset-button:hover {
+    cursor: pointer;
+}
+
+.reset-button:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+@media screen and (min-width: 1024px) {
+    
+    body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .body-interface-section {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: auto;
+        gap: 2rem;
+    }
+
+    .tip-options-container {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-rows: 1fr 1fr;
+        gap: 1rem;
+    }
+
+    .tip-label  {
+        width: 8rem;
+    }
+
+    .custom-tip {
+        width: 8rem;
+    }
+    
+    .interface {
+        padding: 2rem 1.5rem;
+    }
+
+    .tip-amount-container {
+        gap: 3rem;
+    }
+}
+
+
+
